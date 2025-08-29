@@ -46,7 +46,4 @@ The project directory structure is as follows:
 - README.md                # This README file
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
